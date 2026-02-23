@@ -1,0 +1,68 @@
+# WordPress Ignore Rules
+# ======================
+
+# Core WordPress files
+/wp-admin/
+/wp-includes/
+/wp-config.php
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/debug.log
+
+# Plugin-specific ignores
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.phpintel/
+
+# Composer
+/vendor/
+composer.lock
+
+# Node modules (if using build tools)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Build artifacts
+*.zip
+*.tar.gz
+dist/
+build/
+
+# Testing
+.phpunit.result.cache
+coverage/
+.php_cs.cache
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Database dumps
+*.sql
+*.sql.gz
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Qwen Code
+.qwen/
