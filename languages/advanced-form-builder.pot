@@ -1,0 +1,143 @@
+# Copyright (C) 2024 Lemmecode India
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Advanced Form Builder 3.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/support\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-02-23T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI\n"
+"X-Domain: advanced-form-builder\n"
+
+#: advanced-form-builder.php
+msgid "Form saved successfully!"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Entry deleted successfully!"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "No forms found. Create your first form!"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Advanced Form Builder Settings"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "reCAPTCHA Settings"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Get your API keys from <a href=\"https://www.google.com/recaptcha/admin\" target=\"_blank\">Google reCAPTCHA</a>"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Site Key"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Enter your reCAPTCHA v2 site key"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Secret Key"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Enter your reCAPTCHA v2 secret key"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Enable Globally"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Enable reCAPTCHA on all forms by default"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Rate Limiting (Spam Protection)"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Max Submissions"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Maximum submissions allowed per IP"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Time Window (minutes)"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Time window for rate limiting"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Email Settings"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Default From Name"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Default sender name for notification emails"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Save Settings"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Form validation failed. Please refresh the page and try again."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "This form is not yet open for submissions."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "This form is no longer accepting submissions."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "This form has reached its submission limit."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "You have exceeded the maximum number of submissions allowed. Please try again later."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "reCAPTCHA verification failed. Please try again."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Invalid file type for %1$s. Allowed: JPG, PNG, GIF, PDF, DOC, DOCX, TXT"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "File %1$s is too large. Maximum size: 5MB"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Upload error for %1$s: %2$s"
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Field '%1$s' is required."
+msgstr ""
+
+#: advanced-form-builder.php
+msgid "Failed to save form submission. Please try again."
+msgstr ""

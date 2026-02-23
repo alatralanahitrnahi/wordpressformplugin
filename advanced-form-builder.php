@@ -121,6 +121,22 @@ function afb_admin_menu() {
 }
 add_action('admin_menu', 'afb_admin_menu');
 
+// Enqueue admin styles
+function afb_enqueue_admin_styles($hook) {
+    // Only load on plugin pages
+    if (strpos($hook, 'af-builder') === false) {
+        return;
+    }
+    wp_enqueue_style('afb-admin-style', AFB_PLUGIN_URL . 'css/admin-style.css', array(), AFB_VERSION);
+}
+add_action('admin_enqueue_scripts', 'afb_enqueue_admin_styles');
+
+// Enqueue frontend styles
+function afb_enqueue_frontend_styles() {
+    wp_enqueue_style('afb-frontend-style', AFB_PLUGIN_URL . 'css/frontend-style.css', array(), AFB_VERSION);
+}
+add_action('wp_enqueue_scripts', 'afb_enqueue_frontend_styles');
+
 // All Forms page
 function afb_forms_page() {
     global $wpdb;
